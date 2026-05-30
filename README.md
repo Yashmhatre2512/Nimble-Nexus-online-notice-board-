@@ -38,4 +38,8 @@ Screenshots included from the `uploads` folder:
 
 ## License
 This project is provided as-is.
+<<<<<<< HEAD
 
+=======
+SE Mini Project
+>>>>>>> f586080 (Add README with screenshots)
